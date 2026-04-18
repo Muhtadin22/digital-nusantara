@@ -1,0 +1,137 @@
+/* =========================================
+   CONTACT PAGE COMPLEX STYLING
+========================================= */
+
+/* --- 1. Hero Contact --- */
+.contact-hero {
+    min-height: 40vh;
+    padding-top: 80px;
+    padding-bottom: 120px; 
+    background-color: #0f172a !important; 
+}
+
+.bg-grid-dark {
+    background-image: 
+        linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+    background-size: 30px 30px;
+}
+
+/* --- 2. Advanced Contact Icons --- */
+.contact-item:hover h6 {
+    color: #0d6efd !important;
+    transition: color 0.3s ease;
+}
+
+.icon-complex {
+    width: 65px;
+    height: 65px;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.contact-item:hover .icon-complex {
+    transform: translateY(-5px) scale(1.05);
+    background-color: #0d6efd !important;
+    color: #ffffff !important;
+    box-shadow: 0 15px 25px rgba(13, 110, 253, 0.2) !important;
+    border-color: transparent !important;
+}
+
+.contact-info-card {
+    border-top: 5px solid #0d6efd !important;
+}
+
+/* Form Input Styling Modern */
+.form-control {
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s ease;
+    border-radius: 0.5rem;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.15);
+    border-color: #0d6efd;
+    background-color: #ffffff !important;
+}
+
+.btn-hover {
+    transition: all 0.3s ease;
+}
+.btn-hover:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(13, 110, 253, 0.3) !important;
+}
+
+/* --- Social Media Buttons (Dengan Anti-Tabrakan Warna) --- */
+.social-btn {
+    width: 50px; 
+    height: 50px;
+    background-color: #ffffff; /* Latar putih agar SVG merah (#ff0000) menonjol */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    text-decoration: none;
+    border: 1px solid #e2e8f0;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* Transisi mulus untuk perubahan warna SVG */
+.social-btn svg {
+    transition: fill 0.3s ease, transform 0.3s ease;
+}
+
+/* Efek umum saat tombol disorot */
+.social-btn:hover {
+    transform: translateY(-6px);
+    border-color: transparent;
+}
+
+/* MEMAKSA SVG MERAH MENJADI PUTIH SAAT DI-HOVER AGAR TIDAK TABRAKAN */
+.social-btn:hover svg {
+    fill: #ffffff !important; 
+    transform: scale(1.15); /* Ikon sedikit membesar */
+}
+
+/* Warna Merek pada Background saat Hover */
+.social-btn.instagram:hover {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%) !important;
+    box-shadow: 0 10px 20px rgba(220, 39, 67, 0.3);
+}
+
+.social-btn.facebook:hover {
+    background-color: #1877f2 !important;
+    box-shadow: 0 10px 20px rgba(24, 119, 242, 0.3);
+}
+
+.social-btn.twitter:hover {
+    background-color: #f21d1d !important;
+    box-shadow: 0 10px 20px rgba(29, 161, 242, 0.3);
+}
+
+/* --- 4. Complex Integrated Maps Section --- */
+.map-container-card {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    border: 1px solid rgba(0,0,0,0.05) !important;
+}
+
+.map-container-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.15) !important;
+}
+
+.bg-grid-light {
+    background-image: 
+        linear-gradient(rgba(255, 255, 255, 0.15) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.15) 1px, transparent 1px);
+    background-size: 25px 25px;
+}
+
+.map-iframe {
+    filter: grayscale(30%) contrast(105%) opacity(0.9);
+    transition: all 0.5s ease;
+}
+
+.map-container-card:hover .map-iframe {
+    filter: grayscale(0%) contrast(100%) opacity(1);
+}

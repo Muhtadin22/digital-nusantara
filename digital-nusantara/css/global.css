@@ -1,0 +1,171 @@
+/* =========================================
+   1. ROOT VARIABLES & GLOBAL RESET
+========================================= */
+:root {
+    --primary-color: #0d6efd;      /* Blue Bootstrap Standard */
+    --primary-dark: #0a58ca;
+    --text-main: #334155;          /* Slate 700 */
+    --text-muted: #64748b;         /* Slate 500 */
+    --bg-light: #f8fafc;           /* Slate 50 */
+    --bg-dark: #0f172a;            /* Slate 900 */
+}
+
+/* Smooth Scrolling untuk seluruh halaman */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: var(--text-main);
+    background-color: var(--bg-light);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Text Selection (Saat user memblok teks) */
+::selection {
+    background-color: var(--primary-color);
+    color: #ffffff;
+}
+
+/* Custom Scrollbar Premium (Untuk Webkit browser / Chrome) */
+::-webkit-scrollbar {
+    width: 10px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f5f9; 
+}
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1; 
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8; 
+}
+
+/* =========================================
+   2. TYPOGRAPHY & UTILITIES
+========================================= */
+.text-primary { color: var(--primary-color) !important; }
+.bg-primary { background-color: var(--primary-color) !important; }
+
+/* Mengatur kerenggangan teks logo */
+.tracking-tight { letter-spacing: -1px; }
+
+/* Tombol Global Animasi */
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.btn-primary:hover {
+    background-color: var(--primary-dark);
+    border-color: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(13, 110, 253, 0.3) !important;
+}
+
+.transition-all {
+    transition: all 0.3s ease;
+}
+
+/* =========================================
+   3. NAVBAR STYLING & SCROLL EFFECTS
+========================================= */
+.navbar {
+    transition: padding 0.3s ease, background-color 0.3s ease;
+}
+
+.nav-link {
+    font-weight: 600;
+    color: var(--text-muted) !important;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--primary-color) !important;
+}
+
+/* Garis bawah animasi untuk menu aktif */
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 50%;
+    background-color: var(--primary-color);
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.nav-link:hover::after, 
+.nav-link.active::after {
+    width: 80%;
+}
+
+.nav-link.active {
+    color: var(--primary-color) !important;
+}
+
+/* Class ini disuntikkan oleh JavaScript saat di-scroll */
+.navbar-scrolled {
+    padding-top: 0.5rem !important;
+    padding-bottom: 0.5rem !important;
+    background-color: rgba(255, 255, 255, 0.95) !important;
+    backdrop-filter: blur(10px); /* Efek Glassmorphism transparan */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* =========================================
+   4. COMPLEX FOOTER STYLING
+========================================= */
+.footer-complex {
+    background-color: var(--bg-dark) !important; 
+    border-top: 5px solid var(--primary-color) !important;
+    margin-top: 0 !important; 
+}
+
+.footer-complex .form-control { color: #f8fafc !important; }
+.footer-complex .form-control:focus {
+    background-color: #1e293b !important;
+    border-color: var(--primary-color);
+    box-shadow: none;
+}
+.footer-complex .form-control::placeholder { color: var(--text-muted); }
+
+/* Animasi Ikon Social Media */
+.social-icon {
+    width: 40px;
+    height: 40px;
+    font-weight: bold;
+    font-family: monospace;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+.social-icon:hover {
+    background-color: var(--primary-color) !important;
+    color: #ffffff !important;
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(13, 110, 253, 0.4);
+}
+
+/* Navigasi Footer */
+.footer-links a {
+    color: #94a3b8; 
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+.footer-links a:hover {
+    color: var(--primary-color); 
+    transform: translateX(8px); 
+}
+
+.footer-bottom-link { transition: color 0.3s ease; }
+.footer-bottom-link:hover { color: #ffffff !important; }
+.mt-n1 { margin-top: -0.25rem !important; }

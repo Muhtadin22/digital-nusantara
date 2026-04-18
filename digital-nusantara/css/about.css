@@ -1,0 +1,303 @@
+/* =========================================
+   STYLING HALAMAN TENTANG KAMI (ABOUT PAGE)
+========================================= */
+
+/* --- 1. Bagian Atas (Hero Section) --- */
+.about-hero {
+    /* Menentukan tinggi minimal hero section (40% dari tinggi layar) */
+    min-height: 40vh;
+    /* Memberikan jarak kosong di atas dan bawah teks */
+    padding-top: 80px;
+    padding-bottom: 80px;
+    /* Mengubah warna latar menjadi biru sangat gelap (slate dark) */
+    background-color: #0f172a !important;
+}
+
+/* Membuat pola titik-titik (grid) transparan pada latar belakang hero */
+.bg-pattern {
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.05) 1.5px, transparent 1.5px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1.5px, transparent 1.5px);
+    /* Ukuran jarak antar garis/titik pola adalah 30px */
+    background-size: 30px 30px;
+}
+
+
+/* --- 2. Kartu Visi & Misi --- */
+.vision-card {
+    /* Membuat pergerakan animasi (seperti melayang) menjadi halus selama 0.3 detik */
+    transition: transform 0.3s ease;
+    /* Membuat garis tepi tipis berwarna abu-abu terang */
+    border: 1px solid #f1f5f9 !important;
+}
+
+/* Efek ketika mouse diarahkan (hover) ke atas kartu Visi/Misi */
+.vision-card:hover {
+    /* Mengangkat kartu ke atas sejauh 5 pixel */
+    transform: translateY(-5px);
+    /* Menambahkan bayangan lembut di bawah kartu agar terlihat 3D */
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* Membentuk bingkai ikon menjadi lingkaran sempurna */
+.icon-circle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+/* Pengaturan daftar (list) pada bagian Misi */
+.custom-list li {
+    position: relative;
+}
+
+
+/* --- 3. Kartu Core Values (Nilai Perusahaan) --- */
+.value-box {
+    background-color: #ffffff;
+    /* Membuat sudut kartu melengkung modern */
+    border-radius: 1.25rem;
+    /* Animasi kelancaran perubahan elemen di dalam kartu */
+    transition: all 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
+    /* Garis tepi biru super tipis/transparan */
+    border: 1px solid rgba(13, 110, 253, 0.08);
+    /* Bayangan dasar yang sangat samar */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+    /* Penting: Membuat elemen dekoratif tetap berada di dalam batas kartu ini */
+    position: relative;
+    overflow: hidden;
+    height: 100%;
+    z-index: 1;
+}
+
+/* Membuat elemen bola gradasi hiasan di pojok kanan atas kartu Core Values */
+.value-box::before {
+    content: '';
+    position: absolute;
+    /* Posisinya digeser keluar batas agar hanya terlihat lengkungannya */
+    top: -50px;
+    right: -50px;
+    width: 150px;
+    height: 150px;
+    /* Mewarnai hiasan dengan gradasi biru tipis */
+    background: linear-gradient(135deg, rgba(13, 110, 253, 0.08), rgba(13, 110, 253, 0.01));
+    border-radius: 50%;
+    /* Mengatur kecepatan bola membesar saat di-hover */
+    transition: transform 0.6s ease;
+    /* Meletakkan hiasan di belakang teks */
+    z-index: -1;
+}
+
+/* Efek saat kartu Core Values disorot kursor */
+.value-box:hover {
+    /* Kartu melayang ke atas 12 pixel */
+    transform: translateY(-12px);
+    /* Bayangan menebal dan berwarna agak biru */
+    box-shadow: 0 20px 40px rgba(13, 110, 253, 0.15);
+    /* Garis tepi menjadi lebih jelas */
+    border-color: rgba(13, 110, 253, 0.3);
+}
+
+/* Saat kartu di-hover, bola hiasan di latar belakang ikut membesar 4x lipat */
+.value-box:hover::before {
+    transform: scale(4);
+}
+
+/* Styling bingkai ikon di dalam kartu Core Values */
+.value-box .fs-1 {
+    display: inline-flex;
+    /* Memposisikan ikon pas di tengah bingkai */
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    height: 70px;
+    /* Sudut bingkai tidak bulat penuh, tapi melengkung (rounded) */
+    border-radius: 1rem;
+    background: rgba(13, 110, 253, 0.06);
+    color: #0d6efd !important;
+    transition: all 0.5s ease;
+    margin-bottom: 1.5rem !important;
+}
+
+/* Efek pada bingkai ikon saat kartu di-hover */
+.value-box:hover .fs-1 {
+    /* Latar ikon berubah jadi biru solid */
+    background: #0d6efd;
+    /* Ikon di dalamnya berubah jadi putih */
+    color: #ffffff !important;
+    /* Ikon sedikit melompat naik secara mandiri */
+    transform: translateY(-5px);
+    /* Ikon mengeluarkan cahaya/bayangan biru */
+    box-shadow: 0 10px 20px rgba(13, 110, 253, 0.3);
+}
+
+
+/* --- 4. Bagian Profil Tim (Desain Premium 3D) --- */
+
+/* Kotak utama pembungkus setiap anggota tim */
+.team-card-advanced {
+    padding: 2rem 1rem;
+    border-radius: 1.5rem;
+    transition: all 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
+    /* Transparan di awal agar menyatu dengan background */
+    background-color: transparent;
+    border: 1px solid transparent;
+}
+
+/* Saat kartu tim disorot mouse */
+.team-card-advanced:hover {
+    /* Muncul latar belakang putih dan bingkai halus */
+    background-color: #ffffff;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+    transform: translateY(-10px);
+    border-color: #f1f5f9;
+}
+
+/* Kotak pembungkus area foto tim */
+.team-img-wrapper {
+    width: 200px;
+    height: 220px;
+    position: relative;
+    /* Menjaga foto agar tetap berada di atas efek gradasi di belakangnya */
+    z-index: 1;
+}
+
+/* Membuat efek kotak gradasi miring di belakang foto tim */
+.team-img-wrapper::before {
+    content: '';
+    position: absolute;
+    /* Mengikuti ukuran penuh parent-nya (200x220) */
+    top: 0; left: 0; right: 0; bottom: 0;
+    /* Gradasi biru */
+    background: linear-gradient(135deg, #0d6efd, #0dcaf0);
+    border-radius: 1.5rem;
+    /* Ditaruh di belakang foto asli */
+    z-index: -1;
+    /* Dimiringkan -6 derajat ke kiri dan dikecilkan sedikit */
+    transform: rotate(-6deg) scale(0.95);
+    /* Efek memantul saat beranimasi */
+    transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+    /* Dibuat agak transparan */
+    opacity: 0.6;
+}
+
+/* Saat di-hover, kotak gradasi di belakang foto memutar balik ke kanan dan menyala */
+.team-card-advanced:hover .team-img-wrapper::before {
+    transform: rotate(4deg) scale(1.05);
+    opacity: 1;
+}
+
+/* Bingkai langsung yang menempel pada elemen foto asli */
+.team-img-inner {
+    width: 100%;
+    height: 100%;
+    border-radius: 1.5rem;
+    /* Memotong gambar yang keluar dari sudut lengkung */
+    overflow: hidden;
+    /* Memberikan garis tebal putih antara foto dan gradasi belakangnya */
+    border: 4px solid #ffffff;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: all 0.5s ease;
+}
+
+/* Memastikan gambar tidak gepeng dan proporsional */
+.team-img-fluid {
+    width: 100%;
+    height: 100%;
+    /* Object-fit memotong bagian gambar yang tidak pas dengan bingkai (seperti crop otomatis) */
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+/* Memberikan efek zoom perlahan pada wajah di foto saat disorot */
+.team-card-advanced:hover .team-img-fluid {
+    transform: scale(1.1);
+}
+
+
+/* --- 5. Logo Klien (Client Logos) --- */
+
+/* Pengaturan nama-nama klien di bagian bawah halaman */
+.client-logos h4 {
+    transition: opacity 0.3s ease, color 0.3s ease, transform 0.3s ease;
+    /* Kursor diubah jadi standar panah (bukan kursor teks) */
+    cursor: default;
+}
+
+/* Saat nama klien disorot, warnanya menebal dan menyala biru */
+.client-logos h4:hover {
+    opacity: 1 !important;
+    color: #0d6efd;
+    transform: translateY(-3px);
+}
+
+
+/* --- 6. Kartu Sejarah Perusahaan (NEW) --- */
+
+/* Pengaturan kotak utama sejarah perjalanan */
+.history-card {
+    /* Animasi halus saat kartu melayang ke atas */
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* Efek saat kartu sejarah disorot mouse */
+.history-card:hover {
+    /* Menggeser kartu ke atas 8 pixel */
+    transform: translateY(-8px);
+    /* Memberikan bayangan hitam tipis (8% opacity) yang luas */
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08) !important;
+}
+
+/* Pembungkus area foto di kartu sejarah */
+.history-img-wrap {
+    /* Relative agar tulisan 'tahun' (badge) bisa melayang di atas foto ini */
+    position: relative;
+    /* Menyembunyikan sisi foto yang membesar saat efek zoom */
+    overflow: hidden;
+}
+
+/* Pengaturan foto spesifik di sejarah */
+.history-img {
+    /* Menentukan tinggi foto yang seragam di semua kartu sejarah */
+    height: 250px;
+    /* Memastikan transisi halus saat zoom out / kembali ke ukuran asli */
+    transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* Efek Zoom in pada foto sejarah saat kartu disorot */
+.history-card:hover .history-img {
+    /* Memperbesar ukuran gambar sebanyak 8% */
+    transform: scale(1.08);
+}
+
+/* Badge atau penanda Tahun yang melayang di atas foto */
+.history-date-badge {
+    /* Diposisikan melayang independen dari foto */
+    position: absolute;
+    /* Jarak 20 pixel dari tepi bawah foto */
+    bottom: 20px;
+    /* Ditempelkan ke kanan penuh (right: 0) */
+    right: 0;
+    /* Memastikan letaknya di atas gambar (layer depan) */
+    z-index: 2;
+    /* Opsional: Jika ingin efek blur pada badge, bisa aktifkan baris bawah */
+    /* backdrop-filter: blur(5px); */
+}
+
+
+/* --- Kelas Bantuan (Utilities) --- */
+
+/* Merenggangkan jarak antar huruf pada teks (seperti pada teks "Core Values") */
+.tracking-wide {
+    letter-spacing: 2px;
+}
+
+/* Memaksa elemen tampil lebih depan */
+.z-index-1 {
+    z-index: 1;
+}
+
+/* Tambahan: class object-fit agar di HTML bisa panggil langsung (memastikan gambar tak gepeng) */
+.object-fit-cover {
+    object-fit: cover !important;
+}
